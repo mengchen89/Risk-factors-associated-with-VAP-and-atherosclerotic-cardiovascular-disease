@@ -1,0 +1,1568 @@
+                                                   The Jenner System             04:22 Thursday, December 10, 2026     1
+
+                                                  The MEANS Procedure
+
+  Variable   Label                                    Mean         Median        Std Dev        Minimum        Maximum
+  --------------------------------------------------------------------------------------------------------------------
+  VAR7       TG                                  1.7223750      1.7200000      0.7354741      0.5000000      2.9800000
+  VAR12      RLP                                 1.0041250      1.0900000      0.3356184      0.3400000      1.6700000
+  VAR17      中间密度脂蛋白                             0.5428750      0.5350000      0.2017028      0.2100000      0.9000000
+  VAR22      高密度脂蛋白2                             0.3250000      0.3300000      0.1104421      0.1000000      0.5000000
+  VAR27      LDL-C                               3.9922500      3.9950000      0.9397266      2.1200000      5.7400000
+  VAR32      极低密度脂蛋白3                            0.2855000      0.2950000      0.1270991      0.1000000      0.5000000
+  VAR37      HDL-C                               1.2526250      1.2000000      0.2749856      0.8200000      1.8000000
+  VAR42      TC                                  4.9442500      4.7200000      0.8646178      3.5200000      6.4600000
+  VAR52      LDL-P                            1514.7750000   1480.5000000    422.4314183    701.0000000   2442.0000000
+  VAR57      高密度脂蛋白3                             0.8255000      0.8400000      0.2224427      0.4200000      1.1800000
+  VAR62      低密度脂蛋白                              2.7081250      2.6950000      0.7676152      1.5100000      3.9800000
+  VAR67      极低密度脂蛋白                             0.7611250      0.7200000      0.2175292      0.4000000      1.1700000
+  VAR72      非高密度脂蛋白胆固醇                          3.9476250      3.8800000      0.8312782      2.5300000      5.4600000
+  VAR77      脂蛋白 a(Lp(a))                      279.7750000    280.5000000    137.5525653     30.0000000    497.0000000
+  --------------------------------------------------------------------------------------------------------------------
+
+                                                   The Jenner System             04:22 Thursday, December 10, 2026     2
+
+                                                      Obs    risk
+
+                                                        1    B中危
+                                                        2    B中危
+                                                        3    A低危
+                                                        4    A低危
+                                                        5    D极高
+                                                        6    C高危
+                                                        7    A低危
+                                                        8    B中危
+                                                        9    C高危
+                                                       10    D极高
+                                                       11    D极高
+                                                       12    B中危
+                                                       13    D极高
+                                                       14    C高危
+                                                       15    B中危
+                                                       16    C高危
+                                                       17    C高危
+                                                       18    D极高
+                                                       19    C高危
+                                                       20    B中危
+                                                       21    D极高
+                                                       22    B中危
+                                                       23    A低危
+                                                       24    A低危
+                                                       25    A低危
+                                                       26    A低危
+                                                       27    A低危
+                                                       28    D极高
+                                                       29    A低危
+                                                       30    C高危
+                                                       31    A低危
+                                                       32    D极高
+                                                       33    C高危
+                                                       34    D极高
+                                                       35    C高危
+                                                       36    A低危
+                                                       37    B中危
+                                                       38    B中危
+                                                       39    D极高
+                                                       40    B中危
+                                                       41    A低危
+                                                       42    C高危
+                                                       43    A低危
+                                                       44    B中危
+                                                       45    B中危
+                                                       46    D极高
+                                                       47    A低危
+                                                       48    A低危
+                                                       49    C高危
+                                                       50    C高危
+                                                       51    B中危
+                                                       52    C高危
+                                                       53    B中危
+                                                       54    A低危
+                                                       55    D极高
+                                                       56    A低危
+                                                       57    D极高
+                                                       58    A低危
+                                                       59    A低危
+                                                       60    B中危
+                                                       61    D极高
+                                                       62    A低危
+                                                       63    B中危
+                                                       64    D极高
+                                                       65    D极高
+                                                       66    D极高
+                                                       67    A低危
+                                                       68    D极高
+                                                       69    B中危
+                                                       70    D极高
+                                                       71    A低危
+                                                       72    B中危
+                                                       73    A低危
+                                                       74    B中危
+                                                       75    C高危
+                                                       76    B中危
+                                                       77    D极高
+                                                       78    B中危
+                                                       79    C高危
+                                                       80    C高危
+
+                                                   The Jenner System             04:22 Thursday, December 10, 2026     3
+
+                                                   The CORR Procedure
+
+14  Variables:  VAR7     VAR12    VAR17    VAR22    VAR27    VAR32    VAR37    VAR42    VAR52    VAR57    VAR62    VAR67
+                VAR72    VAR77
+
+
+                                                   Simple Statistics
+
+              Variable         N        Mean     Std Dev         Sum     Minimum     Maximum  Label
+
+              VAR7            80     1.72238     0.73547   137.79000     0.50000     2.98000  TG
+              VAR12           80     1.00413     0.33562    80.33000     0.34000     1.67000  RLP
+              VAR17           80     0.54288     0.20170    43.43000     0.21000     0.90000  中间密度脂蛋白
+              VAR22           80     0.32500     0.11044    26.00000     0.10000     0.50000  高密度脂蛋白2
+              VAR27           80     3.99225     0.93973   319.38000     2.12000     5.74000  LDL-C
+              VAR32           80     0.28550     0.12710    22.84000     0.10000     0.50000  极低密度脂蛋白3
+              VAR37           80     1.25263     0.27499   100.21000     0.82000     1.80000  HDL-C
+              VAR42           80     4.94425     0.86462   395.54000     3.52000     6.46000  TC
+              VAR52           80  1514.77500   422.43142      121182   701.00000  2442.00000  LDL-P
+              VAR57           80     0.82550     0.22244    66.04000     0.42000     1.18000  高密度脂蛋白3
+              VAR62           80     2.70813     0.76762   216.65000     1.51000     3.98000  低密度脂蛋白
+              VAR67           80     0.76113     0.21753    60.89000     0.40000     1.17000  极低密度脂蛋白
+              VAR72           80     3.94763     0.83128   315.81000     2.53000     5.46000  非高密度脂蛋白胆固醇
+              VAR77           80   279.77500   137.55257       22382    30.00000   497.00000  脂蛋白 a(Lp(a))
+
+
+                                        Pearson Correlation Coefficients, N = 80
+                                              Prob > |r| under H0: Rho=0
+
+                           VAR7         VAR12         VAR17         VAR22         VAR27         VAR32         VAR37
+
+     VAR7               1.00000      -0.07657      -0.11203      -0.19664      -0.08388       0.16252       0.11622
+     TG                                0.4996        0.3225        0.0804        0.4594        0.1498        0.3046
+
+     VAR12             -0.07657       1.00000       0.03402      -0.00149       0.11901       0.02917      -0.12910
+     RLP                 0.4996                      0.7645        0.9896        0.2930        0.7973        0.2537
+
+     VAR17             -0.11203       0.03402       1.00000       0.12697      -0.00983      -0.03608      -0.12301
+     中间密度脂蛋白             0.3225        0.7645                      0.2617        0.9310        0.7507        0.2770
+
+     VAR22             -0.19664      -0.00149       0.12697       1.00000       0.20119      -0.08982      -0.01453
+     高密度脂蛋白2             0.0804        0.9896        0.2617                      0.0735        0.4282        0.8982
+
+     VAR27             -0.08388       0.11901      -0.00983       0.20119       1.00000       0.21084      -0.11826
+     LDL-C               0.4594        0.2930        0.9310        0.0735                      0.0605        0.2961
+
+     VAR32              0.16252       0.02917      -0.03608      -0.08982       0.21084       1.00000      -0.09017
+     极低密度脂蛋白3            0.1498        0.7973        0.7507        0.4282        0.0605                      0.4264
+
+     VAR37              0.11622      -0.12910      -0.12301      -0.01453      -0.11826      -0.09017       1.00000
+     HDL-C               0.3046        0.2537        0.2770        0.8982        0.2961        0.4264
+
+     VAR42              0.04130      -0.22487      -0.05033       0.09589      -0.06867       0.04384       0.12034
+     TC                  0.7160        0.0449        0.6575        0.3975        0.5450        0.6994        0.2877
+
+     VAR52              0.11127      -0.02777      -0.04287       0.06869      -0.04353      -0.06628       0.01231
+     LDL-P               0.3258        0.8068        0.7057        0.5449        0.7014        0.5592        0.9137
+
+     VAR57              0.17710      -0.00497      -0.04231       0.04194       0.15852       0.10556      -0.11426
+     高密度脂蛋白3             0.1160        0.9651        0.7094        0.7118        0.1602        0.3514        0.3129
+
+     VAR62              0.07580      -0.01830       0.06067      -0.19444       0.08561      -0.02380       0.00899
+     低密度脂蛋白              0.5040        0.8720        0.5930        0.0839        0.4502        0.8340        0.9369
+
+     VAR67              0.09952      -0.03332       0.04966      -0.01204      -0.06098      -0.15264       0.16833
+     极低密度脂蛋白             0.3798        0.7692        0.6618        0.9156        0.5911        0.1765        0.1355
+
+     VAR72             -0.08560       0.00613       0.01953      -0.09779       0.02599      -0.01755       0.08940
+     非高密度脂蛋白胆固醇          0.4502        0.9570        0.8635        0.3882        0.8190        0.8772        0.4303
+
+     VAR77             -0.05747       0.13181      -0.09371       0.01935      -0.05223       0.05329      -0.14635
+     脂蛋白 a(Lp(a))        0.6126        0.2438        0.4084        0.8647        0.6454        0.6387        0.1952
+
+
+                          VAR42         VAR52         VAR57         VAR62         VAR67         VAR72         VAR77
+
+     VAR7               0.04130       0.11127       0.17710       0.07580       0.09952      -0.08560      -0.05747
+     TG                  0.7160        0.3258        0.1160        0.5040        0.3798        0.4502        0.6126
+
+     VAR12             -0.22487      -0.02777      -0.00497      -0.01830      -0.03332       0.00613       0.13181
+     RLP                 0.0449        0.8068        0.9651        0.8720        0.7692        0.9570        0.2438
+
+     VAR17             -0.05033      -0.04287      -0.04231       0.06067       0.04966       0.01953      -0.09371
+     中间密度脂蛋白             0.6575        0.7057        0.7094        0.5930        0.6618        0.8635        0.4084
+
+     VAR22              0.09589       0.06869       0.04194      -0.19444      -0.01204      -0.09779       0.01935
+     高密度脂蛋白2             0.3975        0.5449        0.7118        0.0839        0.9156        0.3882        0.8647
+
+     VAR27             -0.06867      -0.04353       0.15852       0.08561      -0.06098       0.02599      -0.05223
+     LDL-C               0.5450        0.7014        0.1602        0.4502        0.5911        0.8190        0.6454
+
+     VAR32              0.04384      -0.06628       0.10556      -0.02380      -0.15264      -0.01755       0.05329
+     极低密度脂蛋白3            0.6994        0.5592        0.3514        0.8340        0.1765        0.8772        0.6387
+
+     VAR37              0.12034       0.01231      -0.11426       0.00899       0.16833       0.08940      -0.14635
+     HDL-C               0.2877        0.9137        0.3129        0.9369        0.1355        0.4303        0.1952
+
+     VAR42              1.00000       0.03565      -0.04334       0.10657       0.08824       0.14136       0.03297
+     TC                                0.7536        0.7027        0.3468        0.4364        0.2110        0.7716
+
+     VAR52              0.03565       1.00000       0.06650       0.05899       0.00120      -0.04960       0.01311
+     LDL-P               0.7536                      0.5578        0.6032        0.9916        0.6622        0.9081
+
+     VAR57             -0.04334       0.06650       1.00000       0.03129       0.01251      -0.05085       0.20912
+     高密度脂蛋白3             0.7027        0.5578                      0.7829        0.9123        0.6542        0.0627
+
+     VAR62              0.10657       0.05899       0.03129       1.00000      -0.04141      -0.00065      -0.15560
+     低密度脂蛋白              0.3468        0.6032        0.7829                      0.7153        0.9955        0.1681
+
+     VAR67              0.08824       0.00120       0.01251      -0.04141       1.00000       0.07231       0.02644
+     极低密度脂蛋白             0.4364        0.9916        0.9123        0.7153                      0.5238        0.8159
+
+     VAR72              0.14136      -0.04960      -0.05085      -0.00065       0.07231       1.00000       0.03870
+     非高密度脂蛋白胆固醇          0.2110        0.6622        0.6542        0.9955        0.5238                      0.7332
+
+     VAR77              0.03297       0.01311       0.20912      -0.15560       0.02644       0.03870       1.00000
+     脂蛋白 a(Lp(a))        0.7716        0.9081        0.0627        0.1681        0.8159        0.7332
+                                                   The Jenner System             04:22 Thursday, December 10, 2026     4
+
+                                                 The LOGISTIC Procedure
+                                                   Model Information             
+
+                                      Data Set                   VPA.CATEDATA    
+                                      Response Variable          risk            
+                                      Number of Response Levels  4               
+                                      Model                      cumulative logit
+                                      Optimization Technique     Fisher's scoring
+
+                                         Number of Observations Read        80
+                                         Number of Observations Used        80
+
+                                                    Response Profile            
+
+                                        Ordered Value  risk      Total Frequency
+                                        -------------  --------  ---------------
+                                                    1  D极高                    20
+                                                    2  C高危                    16
+                                                    3  B中危                    21
+                                                    4  A低危                    23
+
+                           Probabilities modeled are cumulated over the lower Ordered Values.
+
+                                               Model Convergence Status           
+
+                                     Convergence criterion (GCONV=1E-8) satisfied.
+
+                                    Score Test for the Proportional Odds Assumption
+
+                                    Chi-Square        DF  Pr > ChiSq
+                                    ----------  --------  ----------
+                                        3.5928         2      0.1659
+
+                                                 Model Fit Statistics                
+
+                                  Criterion  Intercept Only  Intercept and Covariates
+                                  ---------  --------------  ------------------------
+                                  AIC               226.469                   228.032
+                                  SC                233.616                   237.560
+                                  -2 Log L          220.469                   220.032
+
+                                         Testing Global Null Hypothesis: BETA=0      
+
+                                   Test              Chi-Square        DF  Pr > ChiSq
+                                   ----------------  ----------  --------  ----------
+                                   Likelihood Ratio      0.4374         1      0.5084
+                                   Score                 0.4551         1      0.4999
+                                   Wald                  0.4176         1      0.5181
+
+                                        Analysis of Maximum Likelihood Estimates                     
+
+                   Parameter                DF  Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+                   -----------------  --------  --------  --------------  ---------------  ----------
+                   Intercept D极高             1   -1.3648          0.4929           7.6665      0.0056
+                   Intercept C高危             1   -0.4577          0.4703           0.9468      0.3305
+                   Intercept B中危             1    0.6551          0.4739           1.9111      0.1668
+                   VAR77                     1  9.497E-4         0.00147           0.4176      0.5181
+
+                                                  Odds Ratio Estimates                
+
+                                                            95% Wald Confidence Limits
+                                  Effect    Point Estimate                            
+                                  --------  --------------  ------------  ------------
+                                  VAR77              1.001         0.998         1.004
+
+                             Association of Predicted Probabilities and Observed Responses
+
+                             Percent Concordant      52.5  Somers' D     0.068
+                             Percent Discordant      45.7  Gamma         0.070
+                             Percent Tied             1.8  Tau-a         0.052
+                             Pairs                   2387  c             0.534
+
+                                   Parameter Estimates and Wald Confidence Intervals 
+
+                                                                95% Confidence Limits
+                                   Parameter          Estimate                       
+                                   -----------------  --------  ----------  ---------
+                                   Intercept D极高       -1.3648     -2.3309    -0.3987
+                                   Intercept C高危       -0.4577     -1.3795     0.4642
+                                   Intercept B中危        0.6551     -0.2737     1.5840
+                                   VAR77              9.497E-4    -0.00193    0.00383
+
+                            Parameter Estimates and Profile-Likelihood Confidence Intervals
+
+                                                         95% Confidence Limits
+                            Parameter          Estimate                       
+                            -----------------  --------  ----------  ---------
+                            Intercept D极高       -1.3648     -2.3258    -0.4362
+                            Intercept C高危       -0.4577     -1.3472     0.4226
+                            Intercept B中危        0.6551     -0.2274     1.5578
+                            VAR77              9.497E-4    -0.00188    0.00377
+
+                                  Odds Ratio Estimates and Wald Confidence Intervals 
+
+                                                                95% Confidence Limits
+                                  Effect        Unit  Estimate                       
+                                  --------  --------  --------  ----------  ---------
+                                  VAR77       1.0000     1.001       0.998      1.004
+
+                            Odds Ratio Estimates and Profile-Likelihood Confidence Intervals
+
+                                                          95% Confidence Limits
+                            Effect        Unit  Estimate                       
+                            --------  --------  --------  ----------  ---------
+                            VAR77       1.0000     1.001       0.998      1.004
+
+                                              Estimated Covariance Matrix                       
+
+                        Parameter          Intercept_D极高  Intercept_C高危  Intercept_B中危     VAR77
+                        -----------------  -------------  -------------  -------------  --------
+                        Intercept_D极高            0.24297       0.210312       0.192866  -0.00062
+                        Intercept_C高危           0.210312       0.221224        0.19878  -0.00061
+                        Intercept_B中危           0.192866        0.19878       0.224588  -0.00059
+                        VAR77                   -0.00062       -0.00061       -0.00059   2.16E-6
+
+                                                   The Jenner System             04:22 Thursday, December 10, 2026     5
+
+                                                 The LOGISTIC Procedure
+                                                   Model Information             
+
+                                      Data Set                   VPA.CATEDATA    
+                                      Response Variable          risk            
+                                      Number of Response Levels  4               
+                                      Model                      cumulative logit
+                                      Optimization Technique     Fisher's scoring
+
+                                         Number of Observations Read        80
+                                         Number of Observations Used        80
+
+                                                    Response Profile            
+
+                                        Ordered Value  risk      Total Frequency
+                                        -------------  --------  ---------------
+                                                    1  D极高                    20
+                                                    2  C高危                    16
+                                                    3  B中危                    21
+                                                    4  A低危                    23
+
+                           Probabilities modeled are cumulated over the lower Ordered Values.
+
+                                               Model Convergence Status           
+
+                                     Convergence criterion (GCONV=1E-8) satisfied.
+
+                                    Score Test for the Proportional Odds Assumption
+
+                                    Chi-Square        DF  Pr > ChiSq
+                                    ----------  --------  ----------
+                                        0.2374         2      0.8881
+
+                                                 Model Fit Statistics                
+
+                                  Criterion  Intercept Only  Intercept and Covariates
+                                  ---------  --------------  ------------------------
+                                  AIC               226.469                   210.217
+                                  SC                233.616                   219.745
+                                  -2 Log L          220.469                   202.217
+
+                                         Testing Global Null Hypothesis: BETA=0      
+
+                                   Test              Chi-Square        DF  Pr > ChiSq
+                                   ----------------  ----------  --------  ----------
+                                   Likelihood Ratio     18.2526         1      <.0001
+                                   Score                16.3642         1      <.0001
+                                   Wald                 15.9472         1      <.0001
+
+                                        Analysis of Maximum Likelihood Estimates                     
+
+                   Parameter                DF  Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+                   -----------------  --------  --------  --------------  ---------------  ----------
+                   Intercept D极高             1   -4.5925          0.9302          24.3733      <.0001
+                   Intercept C高危             1   -3.5550          0.8729          16.5863      <.0001
+                   Intercept B中危             1   -2.2416          0.8169           7.5302      0.0061
+                   VAR52                     1   0.00218        5.456E-4          15.9472      <.0001
+
+                                                  Odds Ratio Estimates                
+
+                                                            95% Wald Confidence Limits
+                                  Effect    Point Estimate                            
+                                  --------  --------------  ------------  ------------
+                                  VAR52              1.002         1.001         1.003
+
+                             Association of Predicted Probabilities and Observed Responses
+
+                             Percent Concordant      68.6  Somers' D     0.375
+                             Percent Discordant      31.1  Gamma         0.376
+                             Percent Tied             0.3  Tau-a         0.283
+                             Pairs                   2387  c             0.687
+
+                                   Parameter Estimates and Wald Confidence Intervals 
+
+                                                                95% Confidence Limits
+                                   Parameter          Estimate                       
+                                   -----------------  --------  ----------  ---------
+                                   Intercept D极高       -4.5925     -6.4157    -2.7693
+                                   Intercept C高危       -3.5550     -5.2658    -1.8441
+                                   Intercept B中危       -2.2416     -3.8427    -0.6406
+                                   VAR52               0.00218     0.00111    0.00325
+
+                            Parameter Estimates and Profile-Likelihood Confidence Intervals
+
+                                                         95% Confidence Limits
+                            Parameter          Estimate                       
+                            -----------------  --------  ----------  ---------
+                            Intercept D极高       -4.5925     -6.4320    -2.8739
+                            Intercept C高危       -3.5550     -5.2893    -1.9262
+                            Intercept B中危       -2.2416     -3.8539    -0.7055
+                            VAR52               0.00218     0.00117    0.00325
+
+                                  Odds Ratio Estimates and Wald Confidence Intervals 
+
+                                                                95% Confidence Limits
+                                  Effect        Unit  Estimate                       
+                                  --------  --------  --------  ----------  ---------
+                                  VAR52       1.0000     1.002       1.001      1.003
+
+                            Odds Ratio Estimates and Profile-Likelihood Confidence Intervals
+
+                                                          95% Confidence Limits
+                            Effect        Unit  Estimate                       
+                            --------  --------  --------  ----------  ---------
+                            VAR52       1.0000     1.002       1.001      1.003
+
+                                              Estimated Covariance Matrix                       
+
+                        Parameter          Intercept_D极高  Intercept_C高危  Intercept_B中危     VAR52
+                        -----------------  -------------  -------------  -------------  --------
+                        Intercept_D极高           0.865324       0.784194       0.708809  -0.00048
+                        Intercept_C高危           0.784194       0.761942       0.680894  -0.00046
+                        Intercept_B中危           0.708809       0.680894       0.667286  -0.00042
+                        VAR52                   -0.00048       -0.00046       -0.00042  2.977E-7
+
+                                                   The Jenner System             04:22 Thursday, December 10, 2026     6
+
+                                                 The LOGISTIC Procedure
+                                                   Model Information             
+
+                                      Data Set                   VPA.CATEDATA    
+                                      Response Variable          risk            
+                                      Number of Response Levels  4               
+                                      Model                      cumulative logit
+                                      Optimization Technique     Fisher's scoring
+
+                                         Number of Observations Read        80
+                                         Number of Observations Used        80
+
+                                                    Response Profile            
+
+                                        Ordered Value  risk      Total Frequency
+                                        -------------  --------  ---------------
+                                                    1  D极高                    20
+                                                    2  C高危                    16
+                                                    3  B中危                    21
+                                                    4  A低危                    23
+
+                           Probabilities modeled are cumulated over the lower Ordered Values.
+
+                                                Class Level Information             
+
+                                                              Design Variables
+                                    Class     Value                                 
+                                    --------  --------  --------  --------  --------
+                                    GRLDLP    中                1         0         0
+                                              低                0         0         0
+                                              极                0         1         0
+                                              高                0         0         1
+
+                                                Model Convergence Status             
+
+                                   Quasi-complete separation of data points detected.
+
+WARNING: The maximum likelihood estimate may not exist.                                                                                                                              
+WARNING: The LOGISTIC procedure continues in spite of the above warning. Results shown are based on the last maximum likelihood iteration. Validity of the model fit is questionable.
+
+                                    Score Test for the Proportional Odds Assumption
+
+                                    Chi-Square        DF  Pr > ChiSq
+                                    ----------  --------  ----------
+                                        0.4090         6      0.9988
+
+                                                 Model Fit Statistics                
+
+                                  Criterion  Intercept Only  Intercept and Covariates
+                                  ---------  --------------  ------------------------
+                                  AIC               226.469                   203.405
+                                  SC                233.616                   217.697
+                                  -2 Log L          220.469                   191.405
+
+                                         Testing Global Null Hypothesis: BETA=0      
+
+                                   Test              Chi-Square        DF  Pr > ChiSq
+                                   ----------------  ----------  --------  ----------
+                                   Likelihood Ratio     29.0647         3      <.0001
+                                   Score                20.2546         3      0.0002
+                                   Wald                  9.6732         3      0.0216
+
+                                              Type 3 Analysis of Effects           
+
+                                    Effect          DF  Wald Chi-Square  Pr > ChiSq
+                                    --------  --------  ---------------  ----------
+                                    GRLDLP           3           9.6732      0.0216
+
+                                        Analysis of Maximum Likelihood Estimates                      
+
+                  Parameter                  DF  Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+                  ---------  --------  --------  --------  --------------  ---------------  ----------
+                  Intercept  D极高              1   -4.5541          1.1252          16.3811      <.0001
+                  Intercept  C高危              1   -3.4812          1.1046           9.9319      0.0016
+                  Intercept  B中危              1   -2.1135          1.0735           3.8764      0.0490
+                  GRLDLP     中                1    3.1850          1.1467           7.7143      0.0055
+                  GRLDLP     极                1   18.2107           461.8           0.0016      0.9685
+                  GRLDLP     高                1    3.4929          1.1252           9.6361      0.0019
+
+                                                 Odds Ratio Estimates                     
+
+                                                                95% Wald Confidence Limits
+                             Effect             Point Estimate                            
+                             -----------------  --------------  ------------  ------------
+                             GRLDLP 中 vs 低              24.167         2.553       228.721
+                             GRLDLP 极 vs 低            >999.999        <0.001      >999.999
+                             GRLDLP 高 vs 低              32.882         3.624       298.373
+
+                             Association of Predicted Probabilities and Observed Responses
+
+                             Percent Concordant      47.0  Somers' D     0.323
+                             Percent Discordant      14.7  Gamma         0.523
+                             Percent Tied            38.2  Tau-a         0.244
+                             Pairs                   2387  c             0.661
+
+                                                   The Jenner System             04:22 Thursday, December 10, 2026     7
+
+                                                 The LOGISTIC Procedure
+                                                   Model Information             
+
+                                      Data Set                   WORK.JJJ        
+                                      Response Variable          risk            
+                                      Number of Response Levels  4               
+                                      Model                      cumulative logit
+                                      Optimization Technique     Fisher's scoring
+
+                                         Number of Observations Read        80
+                                         Number of Observations Used        80
+
+                                                    Response Profile            
+
+                                        Ordered Value  risk      Total Frequency
+                                        -------------  --------  ---------------
+                                                    1  D极高                    20
+                                                    2  C高危                    16
+                                                    3  B中危                    21
+                                                    4  A低危                    23
+
+                           Probabilities modeled are cumulated over the lower Ordered Values.
+
+                                               Model Convergence Status           
+
+                                     Convergence criterion (GCONV=1E-8) satisfied.
+
+                                    Score Test for the Proportional Odds Assumption
+
+                                    Chi-Square        DF  Pr > ChiSq
+                                    ----------  --------  ----------
+                                        0.3330         2      0.8466
+
+                                                 Model Fit Statistics                
+
+                                  Criterion  Intercept Only  Intercept and Covariates
+                                  ---------  --------------  ------------------------
+                                  AIC               226.469                   203.840
+                                  SC                233.616                   213.368
+                                  -2 Log L          220.469                   195.840
+
+                                         Testing Global Null Hypothesis: BETA=0      
+
+                                   Test              Chi-Square        DF  Pr > ChiSq
+                                   ----------------  ----------  --------  ----------
+                                   Likelihood Ratio     24.6294         1      <.0001
+                                   Score                18.9536         1      <.0001
+                                   Wald                 17.3698         1      <.0001
+
+                                        Analysis of Maximum Likelihood Estimates                     
+
+                   Parameter                DF  Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+                   -----------------  --------  --------  --------------  ---------------  ----------
+                   Intercept D极高             1   -4.2212          0.8157          26.7773      <.0001
+                   Intercept C高危             1   -3.1663          0.7722          16.8126      <.0001
+                   Intercept B中危             1   -1.7945          0.7265           6.1005      0.0135
+                   cid                       1    0.2459          0.0590          17.3698      <.0001
+
+                                                  Odds Ratio Estimates                
+
+                                                            95% Wald Confidence Limits
+                                  Effect    Point Estimate                            
+                                  --------  --------------  ------------  ------------
+                                  cid                1.279         1.139         1.436
+
+                             Association of Predicted Probabilities and Observed Responses
+
+                             Percent Concordant      47.0  Somers' D     0.323
+                             Percent Discordant      14.7  Gamma         0.523
+                             Percent Tied            38.2  Tau-a         0.244
+                             Pairs                   2387  c             0.661
+
+                                   Parameter Estimates and Wald Confidence Intervals 
+
+                                                                95% Confidence Limits
+                                   Parameter          Estimate                       
+                                   -----------------  --------  ----------  ---------
+                                   Intercept D极高       -4.2212     -5.8200    -2.6224
+                                   Intercept C高危       -3.1663     -4.6798    -1.6528
+                                   Intercept B中危       -1.7945     -3.2185    -0.3705
+                                   cid                  0.2459      0.1303     0.3615
+
+                            Parameter Estimates and Profile-Likelihood Confidence Intervals
+
+                                                         95% Confidence Limits
+                            Parameter          Estimate                       
+                            -----------------  --------  ----------  ---------
+                            Intercept D极高       -4.2212     -5.9782    -2.7721
+                            Intercept C高危       -3.1663     -4.8418    -1.8023
+                            Intercept B中危       -1.7945     -3.3960    -0.5117
+                            cid                  0.2459      0.1412     0.3743
+
+                                  Odds Ratio Estimates and Wald Confidence Intervals 
+
+                                                                95% Confidence Limits
+                                  Effect        Unit  Estimate                       
+                                  --------  --------  --------  ----------  ---------
+                                  cid         1.0000     1.279       1.139      1.436
+
+                            Odds Ratio Estimates and Profile-Likelihood Confidence Intervals
+
+                                                          95% Confidence Limits
+                            Effect        Unit  Estimate                       
+                            --------  --------  --------  ----------  ---------
+                            cid         1.0000     1.279       1.152      1.454
+
+                                              Estimated Covariance Matrix                       
+
+                        Parameter          Intercept_D极高  Intercept_C高危  Intercept_B中危       cid
+                        -----------------  -------------  -------------  -------------  --------
+                        Intercept_D极高           0.665434       0.601923       0.536642  -0.04533
+                        Intercept_C高危           0.601923       0.596294       0.524505  -0.04325
+                        Intercept_B中危           0.536642       0.524505       0.527866  -0.03952
+                        cid                     -0.04533       -0.04325       -0.03952  0.003481
+
+                                                   The Jenner System             04:22 Thursday, December 10, 2026     8
+
+                                                 The LOGISTIC Procedure
+                                                   Model Information             
+
+                                      Data Set                   VPA.CATEDATA    
+                                      Response Variable          risk            
+                                      Number of Response Levels  4               
+                                      Model                      cumulative logit
+                                      Optimization Technique     Fisher's scoring
+
+                                         Number of Observations Read        80
+                                         Number of Observations Used        80
+
+                                                    Response Profile            
+
+                                        Ordered Value  risk      Total Frequency
+                                        -------------  --------  ---------------
+                                                    1  D极高                    20
+                                                    2  C高危                    16
+                                                    3  B中危                    21
+                                                    4  A低危                    23
+
+                           Probabilities modeled are cumulated over the lower Ordered Values.
+
+                                                Class Level Information        
+
+                                                              Design Variables
+                                         Class     Value                       
+                                         --------  --------  --------  --------
+                                         VAR47     A                0         0
+                                                   B                1         0
+                                                   C                0         1
+
+                                               Model Convergence Status           
+
+                                     Convergence criterion (GCONV=1E-8) satisfied.
+
+                                    Score Test for the Proportional Odds Assumption
+
+                                    Chi-Square        DF  Pr > ChiSq
+                                    ----------  --------  ----------
+                                        8.3081         4      0.0809
+
+                                                 Model Fit Statistics                
+
+                                  Criterion  Intercept Only  Intercept and Covariates
+                                  ---------  --------------  ------------------------
+                                  AIC               226.469                   223.981
+                                  SC                233.616                   235.892
+                                  -2 Log L          220.469                   213.981
+
+                                         Testing Global Null Hypothesis: BETA=0      
+
+                                   Test              Chi-Square        DF  Pr > ChiSq
+                                   ----------------  ----------  --------  ----------
+                                   Likelihood Ratio      6.4881         2      0.0390
+                                   Score                 5.9826         2      0.0502
+                                   Wald                  6.5965         2      0.0369
+
+                                              Type 3 Analysis of Effects           
+
+                                    Effect          DF  Wald Chi-Square  Pr > ChiSq
+                                    --------  --------  ---------------  ----------
+                                    VAR47            2           6.5965      0.0369
+
+                                        Analysis of Maximum Likelihood Estimates                      
+
+                  Parameter                  DF  Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+                  ---------  --------  --------  --------  --------------  ---------------  ----------
+                  Intercept  D极高              1   -1.8304          0.4241          18.6258      <.0001
+                  Intercept  C高危              1   -0.8624          0.3849           5.0208      0.0250
+                  Intercept  B中危              1    0.3324          0.3727           0.7953      0.3725
+                  VAR47      B                1    0.6083          0.5004           1.4777      0.2241
+                  VAR47      C                1    1.3148          0.5128           6.5730      0.0104
+
+                                                  Odds Ratio Estimates                  
+
+                                                              95% Wald Confidence Limits
+                                Effect        Point Estimate                            
+                                ------------  --------------  ------------  ------------
+                                VAR47 B vs A           1.837         0.689         4.899
+                                VAR47 C vs A           3.724         1.363        10.175
+
+                             Association of Predicted Probabilities and Observed Responses
+
+                             Percent Concordant      45.7  Somers' D     0.230
+                             Percent Discordant      22.6  Gamma         0.337
+                             Percent Tied            31.7  Tau-a         0.174
+                             Pairs                   2387  c             0.615
+
+                                                   The Jenner System             04:22 Thursday, December 10, 2026     9
+
+                                                 The LOGISTIC Procedure
+                                                   Model Information             
+
+                                      Data Set                   VPA.CATEDATA    
+                                      Response Variable          risk            
+                                      Number of Response Levels  4               
+                                      Model                      cumulative logit
+                                      Optimization Technique     Fisher's scoring
+
+                                         Number of Observations Read        80
+                                         Number of Observations Used        80
+
+                                                    Response Profile            
+
+                                        Ordered Value  risk      Total Frequency
+                                        -------------  --------  ---------------
+                                                    1  D极高                    20
+                                                    2  C高危                    16
+                                                    3  B中危                    21
+                                                    4  A低危                    23
+
+                           Probabilities modeled are cumulated over the lower Ordered Values.
+
+                                                Class Level Information       
+
+                                                              Design Variables
+                                          Class     Value                     
+                                          --------  --------  ----------------
+                                          LDLmode   不正                       1
+                                                    正常                       0
+
+                                               Model Convergence Status           
+
+                                     Convergence criterion (GCONV=1E-8) satisfied.
+
+                                    Score Test for the Proportional Odds Assumption
+
+                                    Chi-Square        DF  Pr > ChiSq
+                                    ----------  --------  ----------
+                                        3.1110         2      0.2111
+
+                                                 Model Fit Statistics                
+
+                                  Criterion  Intercept Only  Intercept and Covariates
+                                  ---------  --------------  ------------------------
+                                  AIC               226.469                   224.075
+                                  SC                233.616                   233.603
+                                  -2 Log L          220.469                   216.075
+
+                                         Testing Global Null Hypothesis: BETA=0      
+
+                                   Test              Chi-Square        DF  Pr > ChiSq
+                                   ----------------  ----------  --------  ----------
+                                   Likelihood Ratio      4.3942         1      0.0361
+                                   Score                 4.1925         1      0.0406
+                                   Wald                  4.3854         1      0.0362
+
+                                              Type 3 Analysis of Effects           
+
+                                    Effect          DF  Wald Chi-Square  Pr > ChiSq
+                                    --------  --------  ---------------  ----------
+                                    LDLmode          1           4.3854      0.0362
+
+                                        Analysis of Maximum Likelihood Estimates                      
+
+                  Parameter                  DF  Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+                  ---------  --------  --------  --------  --------------  ---------------  ----------
+                  Intercept  D极高              1   -1.7853          0.4203          18.0438      <.0001
+                  Intercept  C高危              1   -0.8527          0.3840           4.9300      0.0264
+                  Intercept  B中危              1    0.3200          0.3723           0.7389      0.3900
+                  LDLmode    不正               1    0.9238          0.4412           4.3854      0.0362
+
+                                                  Odds Ratio Estimates                        
+
+                                                                    95% Wald Confidence Limits
+                          Effect                    Point Estimate                            
+                          ------------------------  --------------  ------------  ------------
+                          LDLmode 不正 vs 正常                   2.519         1.061         5.980
+
+                             Association of Predicted Probabilities and Observed Responses
+
+                             Percent Concordant      30.3  Somers' D     0.160
+                             Percent Discordant      14.3  Gamma         0.360
+                             Percent Tied            55.4  Tau-a         0.121
+                             Pairs                   2387  c             0.580
+
+                                                   The Jenner System             04:22 Thursday, December 10, 2026    10
+
+                                                 The LOGISTIC Procedure
+                                                   Model Information             
+
+                                      Data Set                   VPA.CATEDATA    
+                                      Response Variable          risk            
+                                      Number of Response Levels  4               
+                                      Model                      cumulative logit
+                                      Optimization Technique     Fisher's scoring
+
+                                         Number of Observations Read        80
+                                         Number of Observations Used        80
+
+                                                    Response Profile            
+
+                                        Ordered Value  risk      Total Frequency
+                                        -------------  --------  ---------------
+                                                    1  D极高                    20
+                                                    2  C高危                    16
+                                                    3  B中危                    21
+                                                    4  A低危                    23
+
+                           Probabilities modeled are cumulated over the lower Ordered Values.
+
+                                               Model Convergence Status           
+
+                                     Convergence criterion (GCONV=1E-8) satisfied.
+
+                                    Score Test for the Proportional Odds Assumption
+
+                                    Chi-Square        DF  Pr > ChiSq
+                                    ----------  --------  ----------
+                                        3.6462         2      0.1615
+
+                                                 Model Fit Statistics                
+
+                                  Criterion  Intercept Only  Intercept and Covariates
+                                  ---------  --------------  ------------------------
+                                  AIC               226.469                   225.265
+                                  SC                233.616                   234.793
+                                  -2 Log L          220.469                   217.265
+
+                                         Testing Global Null Hypothesis: BETA=0      
+
+                                   Test              Chi-Square        DF  Pr > ChiSq
+                                   ----------------  ----------  --------  ----------
+                                   Likelihood Ratio      3.2041         1      0.0735
+                                   Score                 3.2660         1      0.0707
+                                   Wald                  3.0084         1      0.0828
+
+                                        Analysis of Maximum Likelihood Estimates                     
+
+                   Parameter                DF  Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+                   -----------------  --------  --------  --------------  ---------------  ----------
+                   Intercept D极高             1   -2.6343          0.9343           7.9493      0.0048
+                   Intercept C高危             1   -1.6947          0.9071           3.4903      0.0617
+                   Intercept B中危             1   -0.5549          0.8894           0.3893      0.5327
+                   VAR27                     1    0.3796          0.2188           3.0084      0.0828
+
+                                                  Odds Ratio Estimates                
+
+                                                            95% Wald Confidence Limits
+                                  Effect    Point Estimate                            
+                                  --------  --------------  ------------  ------------
+                                  VAR27              1.462         0.952         2.245
+
+                             Association of Predicted Probabilities and Observed Responses
+
+                             Percent Concordant      57.6  Somers' D     0.157
+                             Percent Discordant      41.9  Gamma         0.158
+                             Percent Tied             0.4  Tau-a         0.119
+                             Pairs                   2387  c             0.579
+
+                                   Parameter Estimates and Wald Confidence Intervals 
+
+                                                                95% Confidence Limits
+                                   Parameter          Estimate                       
+                                   -----------------  --------  ----------  ---------
+                                   Intercept D极高       -2.6343     -4.4655    -0.8030
+                                   Intercept C高危       -1.6947     -3.4727     0.0832
+                                   Intercept B中危       -0.5549     -2.2982     1.1883
+                                   VAR27                0.3796     -0.0493     0.8085
+
+                            Parameter Estimates and Profile-Likelihood Confidence Intervals
+
+                                                         95% Confidence Limits
+                            Parameter          Estimate                       
+                            -----------------  --------  ----------  ---------
+                            Intercept D极高       -2.6343     -4.4414    -0.8804
+                            Intercept C高危       -1.6947     -3.4208   -7.33E-4
+                            Intercept B中危       -0.5549     -2.2366     1.1200
+                            VAR27                0.3796     -0.0361     0.8008
+
+                                  Odds Ratio Estimates and Wald Confidence Intervals 
+
+                                                                95% Confidence Limits
+                                  Effect        Unit  Estimate                       
+                                  --------  --------  --------  ----------  ---------
+                                  VAR27       1.0000     1.462       0.952      2.245
+
+                            Odds Ratio Estimates and Profile-Likelihood Confidence Intervals
+
+                                                          95% Confidence Limits
+                            Effect        Unit  Estimate                       
+                            --------  --------  --------  ----------  ---------
+                            VAR27       1.0000     1.462       0.965      2.227
+
+                                              Estimated Covariance Matrix                       
+
+                        Parameter          Intercept_D极高  Intercept_C高危  Intercept_B中危     VAR27
+                        -----------------  -------------  -------------  -------------  --------
+                        Intercept_D极高           0.872955       0.824941       0.788648   -0.1964
+                        Intercept_C高危           0.824941       0.822896       0.781479   -0.1922
+                        Intercept_B中危           0.788648       0.781479       0.791087  -0.18675
+                        VAR27                    -0.1964        -0.1922       -0.18675  0.047894
+
+                                                   The Jenner System             04:22 Thursday, December 10, 2026    11
+
+                                                 The LOGISTIC Procedure
+                                                   Model Information             
+
+                                      Data Set                   VPA.CATEDATA    
+                                      Response Variable          risk            
+                                      Number of Response Levels  4               
+                                      Model                      cumulative logit
+                                      Optimization Technique     Fisher's scoring
+
+                                         Number of Observations Read        80
+                                         Number of Observations Used        80
+
+                                                    Response Profile            
+
+                                        Ordered Value  risk      Total Frequency
+                                        -------------  --------  ---------------
+                                                    1  D极高                    20
+                                                    2  C高危                    16
+                                                    3  B中危                    21
+                                                    4  A低危                    23
+
+                           Probabilities modeled are cumulated over the lower Ordered Values.
+
+                                                Class Level Information       
+
+                                                              Design Variables
+                                          Class     Value                     
+                                          --------  --------  ----------------
+                                          GRLDLC    不正                       1
+                                                    正常                       0
+
+                                               Model Convergence Status           
+
+                                     Convergence criterion (GCONV=1E-8) satisfied.
+
+                                    Score Test for the Proportional Odds Assumption
+
+                                    Chi-Square        DF  Pr > ChiSq
+                                    ----------  --------  ----------
+                                        5.2256         2      0.0733
+
+                                                 Model Fit Statistics                
+
+                                  Criterion  Intercept Only  Intercept and Covariates
+                                  ---------  --------------  ------------------------
+                                  AIC               226.469                   223.689
+                                  SC                233.616                   233.217
+                                  -2 Log L          220.469                   215.689
+
+                                         Testing Global Null Hypothesis: BETA=0      
+
+                                   Test              Chi-Square        DF  Pr > ChiSq
+                                   ----------------  ----------  --------  ----------
+                                   Likelihood Ratio      4.7806         1      0.0288
+                                   Score                 4.9457         1      0.0262
+                                   Wald                  4.3972         1      0.0360
+
+                                              Type 3 Analysis of Effects           
+
+                                    Effect          DF  Wald Chi-Square  Pr > ChiSq
+                                    --------  --------  ---------------  ----------
+                                    GRLDLC           1           4.3972      0.0360
+
+                                        Analysis of Maximum Likelihood Estimates                      
+
+                  Parameter                  DF  Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+                  ---------  --------  --------  --------  --------------  ---------------  ----------
+                  Intercept  D极高              1   -1.7903          0.4326          17.1299      <.0001
+                  Intercept  C高危              1   -0.8328          0.3972           4.3959      0.0360
+                  Intercept  B中危              1    0.3280          0.3865           0.7204      0.3960
+                  GRLDLC     不正               1    0.9457          0.4510           4.3972      0.0360
+
+                                                 Odds Ratio Estimates                        
+
+                                                                   95% Wald Confidence Limits
+                          Effect                   Point Estimate                            
+                          -----------------------  --------------  ------------  ------------
+                          GRLDLC 不正 vs 正常                   2.574         1.064         6.231
+
+                             Association of Predicted Probabilities and Observed Responses
+
+                             Percent Concordant      30.3  Somers' D     0.171
+                             Percent Discordant      13.2  Gamma         0.392
+                             Percent Tied            56.5  Tau-a         0.129
+                             Pairs                   2387  c             0.585
+
+                                                   The Jenner System             04:22 Thursday, December 10, 2026    12
+
+                                                   The FREQ Procedure
+
+                                                 Table of TGRLP by risk
+
+                                 TGRLP(脂蛋白残粒)     risk
+
+                                 Frequency|
+                                 Row Pct  |A低危     |B中危     |C高危     |D极高     |  Total
+                                 ---------+--------+--------+--------+--------+
+                                 不正       |     13 |     14 |     15 |     15 |     57
+                                          |  22.81 |  24.56 |  26.32 |  26.32 |
+                                 ---------+--------+--------+--------+--------+
+                                 正常       |     10 |      7 |      1 |      5 |     23
+                                          |  43.48 |  30.43 |   4.35 |  21.74 |
+                                 ---------+--------+--------+--------+--------+
+                                 Total          23       21       16       20       80
+
+                                         Statistics for Table of TGRLP by risk
+
+                                 Statistic                     DF       Value      Prob
+                                 ------------------------------------------------------
+                                 Chi-Square                     3      6.7425    0.0806
+                                 Likelihood Ratio Chi-Square    3      7.7830    0.0507
+                                 Mantel-Haenszel Chi-Square     1      3.2952    0.0695
+                                 Phi Coefficient                       0.2903
+                                 Contingency Coefficient               0.2788
+                                 Cramer's V                            0.2903
+
+                                                    Sample Size = 80
+
+                                                   The Jenner System             04:22 Thursday, December 10, 2026    13
+
+                                                   The FREQ Procedure
+
+                                               Table of TGmidzdb by risk
+
+                                 TGmidzdb(中间密度脂蛋白)     risk
+
+                                 Frequency|
+                                 Row Pct  |A低危     |B中危     |C高危     |D极高     |  Total
+                                 ---------+--------+--------+--------+--------+
+                                 不正       |     13 |     10 |      6 |     12 |     41
+                                          |  31.71 |  24.39 |  14.63 |  29.27 |
+                                 ---------+--------+--------+--------+--------+
+                                 正常       |     10 |     11 |     10 |      8 |     39
+                                          |  25.64 |  28.21 |  25.64 |  20.51 |
+                                 ---------+--------+--------+--------+--------+
+                                 Total          23       21       16       20       80
+
+                                        Statistics for Table of TGmidzdb by risk
+
+                                 Statistic                     DF       Value      Prob
+                                 ------------------------------------------------------
+                                 Chi-Square                     3      2.1903    0.5339
+                                 Likelihood Ratio Chi-Square    3      2.2062    0.5307
+                                 Mantel-Haenszel Chi-Square     1      0.0003    0.9865
+                                 Phi Coefficient                       0.1655
+                                 Contingency Coefficient               0.1632
+                                 Cramer's V                            0.1655
+
+                                           Fisher's Exact Test
+                                           ----------------------------------
+                                           Table Probability (P)       0.0039
+                                           Pr <= P                     0.5583
+
+                                                    Sample Size = 80
+
+                                                   The Jenner System             04:22 Thursday, December 10, 2026    14
+
+                                                   The FREQ Procedure
+
+                                                Table of GRLDLC by risk
+
+                                 GRLDLC(低密度脂蛋白胆固醇(LDL-C))     risk
+
+                                 Frequency|
+                                 Row Pct  |A低危     |B中危     |C高危     |D极高     |  Total
+                                 ---------+--------+--------+--------+--------+
+                                 不正       |     15 |     10 |     13 |     18 |     56
+                                          |  26.79 |  17.86 |  23.21 |  32.14 |
+                                 ---------+--------+--------+--------+--------+
+                                 正常       |      8 |     11 |      3 |      2 |     24
+                                          |  33.33 |  45.83 |  12.50 |   8.33 |
+                                 ---------+--------+--------+--------+--------+
+                                 Total          23       21       16       20       80
+
+                                         Statistics for Table of GRLDLC by risk
+
+                                 Statistic                     DF       Value      Prob
+                                 ------------------------------------------------------
+                                 Chi-Square                     3     10.0334    0.0183
+                                 Likelihood Ratio Chi-Square    3     10.5078    0.0147
+                                 Mantel-Haenszel Chi-Square     1      5.3013    0.0213
+                                 Phi Coefficient                       0.3541
+                                 Contingency Coefficient               0.3338
+                                 Cramer's V                            0.3541
+
+                                           Fisher's Exact Test
+                                           ----------------------------------
+                                           Table Probability (P)       0.0001
+                                           Pr <= P                     0.0192
+
+                                                    Sample Size = 80
+
+                                                   The Jenner System             04:22 Thursday, December 10, 2026    15
+
+                                                   The FREQ Procedure
+
+                                                Table of GRHDLC by risk
+
+                                 GRHDLC(高密度脂蛋白胆固醇(HDL-C))     risk
+
+                                 Frequency|
+                                 Row Pct  |A低危     |B中危     |C高危     |D极高     |  Total
+                                 ---------+--------+--------+--------+--------+
+                                 不正       |      7 |      4 |      2 |      7 |     20
+                                          |  35.00 |  20.00 |  10.00 |  35.00 |
+                                 ---------+--------+--------+--------+--------+
+                                 正常       |     16 |     17 |     14 |     13 |     60
+                                          |  26.67 |  28.33 |  23.33 |  21.67 |
+                                 ---------+--------+--------+--------+--------+
+                                 Total          23       21       16       20       80
+
+                                         Statistics for Table of GRHDLC by risk
+
+                                 Statistic                     DF       Value      Prob
+                                 ------------------------------------------------------
+                                 Chi-Square                     3      3.1591    0.3677
+                                 Likelihood Ratio Chi-Square    3      3.3016    0.3474
+                                 Mantel-Haenszel Chi-Square     1      0.0281    0.8668
+                                 Phi Coefficient                       0.1987
+                                 Contingency Coefficient               0.1949
+                                 Cramer's V                            0.1987
+
+                                           Fisher's Exact Test
+                                           ----------------------------------
+                                           Table Probability (P)       0.0039
+                                           Pr <= P                     0.3812
+
+                                                    Sample Size = 80
+
+                                                   The Jenner System             04:22 Thursday, December 10, 2026    16
+
+                                                   The FREQ Procedure
+
+                                                 Table of GRTC by risk
+
+                                 GRTC(总胆固醇(TC))     risk
+
+                                 Frequency|
+                                 Row Pct  |A低危     |B中危     |C高危     |D极高     |  Total
+                                 ---------+--------+--------+--------+--------+
+                                 不正       |     11 |      8 |      5 |      8 |     32
+                                          |  34.38 |  25.00 |  15.63 |  25.00 |
+                                 ---------+--------+--------+--------+--------+
+                                 正常       |     12 |     13 |     11 |     12 |     48
+                                          |  25.00 |  27.08 |  22.92 |  25.00 |
+                                 ---------+--------+--------+--------+--------+
+                                 Total          23       21       16       20       80
+
+                                          Statistics for Table of GRTC by risk
+
+                                 Statistic                     DF       Value      Prob
+                                 ------------------------------------------------------
+                                 Chi-Square                     3      1.1291    0.7700
+                                 Likelihood Ratio Chi-Square    3      1.1352    0.7686
+                                 Mantel-Haenszel Chi-Square     1      0.3998    0.5272
+                                 Phi Coefficient                       0.1188
+                                 Contingency Coefficient               0.1180
+                                 Cramer's V                            0.1188
+
+                                           Fisher's Exact Test
+                                           ----------------------------------
+                                           Table Probability (P)       0.0069
+                                           Pr <= P                     0.7844
+
+                                                    Sample Size = 80
+
+                                                   The Jenner System             04:22 Thursday, December 10, 2026    17
+
+                                                   The FREQ Procedure
+
+                                                 Table of VAR47 by risk
+
+                                 VAR47(LDL密度模式)     risk
+
+                                 Frequency|
+                                 Row Pct  |A低危     |B中危     |C高危     |D极高     |  Total
+                                 ---------+--------+--------+--------+--------+
+                                 A        |     11 |      8 |      2 |      5 |     26
+                                          |  42.31 |  30.77 |   7.69 |  19.23 |
+                                 ---------+--------+--------+--------+--------+
+                                 B        |      6 |     10 |      6 |      5 |     27
+                                          |  22.22 |  37.04 |  22.22 |  18.52 |
+                                 ---------+--------+--------+--------+--------+
+                                 C        |      6 |      3 |      8 |     10 |     27
+                                          |  22.22 |  11.11 |  29.63 |  37.04 |
+                                 ---------+--------+--------+--------+--------+
+                                 Total          23       21       16       20       80
+
+                                         Statistics for Table of VAR47 by risk
+
+                                 Statistic                     DF       Value      Prob
+                                 ------------------------------------------------------
+                                 Chi-Square                     6     11.8716    0.0649
+                                 Likelihood Ratio Chi-Square    6     12.5536    0.0507
+                                 Mantel-Haenszel Chi-Square     1      5.9961    0.0143
+                                 Phi Coefficient                       0.3852
+                                 Contingency Coefficient               0.3595
+                                 Cramer's V                            0.2724
+
+                                           Fisher's Exact Test
+                                           ----------------------------------
+                                           Table Probability (P)     8.150E-7
+                                           Pr <= P                     0.0630
+
+                                                    Sample Size = 80
+
+                                                   The Jenner System             04:22 Thursday, December 10, 2026    18
+
+                                                   The FREQ Procedure
+
+                                                Table of GRLDLP by risk
+
+                                 GRLDLP(低密度脂蛋白颗粒(LDL-P))     risk
+
+                                 Frequency|
+                                 Row Pct  |A低危     |B中危     |C高危     |D极高     |  Total
+                                 ---------+--------+--------+--------+--------+
+                                 中        |      6 |      8 |      5 |      5 |     24
+                                          |  25.00 |  33.33 |  20.83 |  20.83 |
+                                 ---------+--------+--------+--------+--------+
+                                 低        |      8 |      1 |      0 |      0 |      9
+                                          |  88.89 |  11.11 |   0.00 |   0.00 |
+                                 ---------+--------+--------+--------+--------+
+                                 极        |      0 |      0 |      0 |      4 |      4
+                                          |   0.00 |   0.00 |   0.00 | 100.00 |
+                                 ---------+--------+--------+--------+--------+
+                                 高        |      9 |     12 |     11 |     11 |     43
+                                          |  20.93 |  27.91 |  25.58 |  25.58 |
+                                 ---------+--------+--------+--------+--------+
+                                 Total          23       21       16       20       80
+
+                                         Statistics for Table of GRLDLP by risk
+
+                                 Statistic                     DF       Value      Prob
+                                 ------------------------------------------------------
+                                 Chi-Square                     9     30.5438    0.0004
+                                 Likelihood Ratio Chi-Square    9     29.8368    0.0005
+                                 Mantel-Haenszel Chi-Square     1      2.0140    0.1559
+                                 Phi Coefficient                       0.6179
+                                 Contingency Coefficient               0.5256
+                                 Cramer's V                            0.3567
+
+            WARNING: 56% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+                                                    Sample Size = 80
+
+                                                   The Jenner System             04:22 Thursday, December 10, 2026    19
+
+                                                   The FREQ Procedure
+
+                                                Table of GRALPA by risk
+
+                                 GRALPA(脂蛋白 a(Lp(a)))     risk
+
+                                 Frequency|
+                                 Row Pct  |A低危     |B中危     |C高危     |D极高     |  Total
+                                 ---------+--------+--------+--------+--------+
+                                 不正       |     14 |      8 |      7 |      8 |     37
+                                          |  37.84 |  21.62 |  18.92 |  21.62 |
+                                 ---------+--------+--------+--------+--------+
+                                 正常       |      9 |     13 |      9 |     12 |     43
+                                          |  20.93 |  30.23 |  20.93 |  27.91 |
+                                 ---------+--------+--------+--------+--------+
+                                 Total          23       21       16       20       80
+
+                                         Statistics for Table of GRALPA by risk
+
+                                 Statistic                     DF       Value      Prob
+                                 ------------------------------------------------------
+                                 Chi-Square                     3      2.8937    0.4083
+                                 Likelihood Ratio Chi-Square    3      2.9033    0.4068
+                                 Mantel-Haenszel Chi-Square     1      1.4783    0.2240
+                                 Phi Coefficient                       0.1902
+                                 Contingency Coefficient               0.1868
+                                 Cramer's V                            0.1902
+
+                                                    Sample Size = 80
+
+                                                   The Jenner System             04:22 Thursday, December 10, 2026    20
+
+                                                   The FREQ Procedure
+
+                                                 Table of AGEGR by risk
+
+                                 AGEGR(年龄组)     risk
+
+                                 Frequency|
+                                 Row Pct  |A低危     |B中危     |C高危     |D极高     |  Total
+                                 ---------+--------+--------+--------+--------+
+                                 中年       |      5 |      3 |      4 |      4 |     16
+                                          |  31.25 |  18.75 |  25.00 |  25.00 |
+                                 ---------+--------+--------+--------+--------+
+                                 中老年      |     12 |      8 |      7 |      7 |     34
+                                          |  35.29 |  23.53 |  20.59 |  20.59 |
+                                 ---------+--------+--------+--------+--------+
+                                 青中年      |      6 |     10 |      5 |      9 |     30
+                                          |  20.00 |  33.33 |  16.67 |  30.00 |
+                                 ---------+--------+--------+--------+--------+
+                                 Total          23       21       16       20       80
+
+                                         Statistics for Table of AGEGR by risk
+
+                                 Statistic                     DF       Value      Prob
+                                 ------------------------------------------------------
+                                 Chi-Square                     6      3.2895    0.7717
+                                 Likelihood Ratio Chi-Square    6      3.3406    0.7650
+                                 Mantel-Haenszel Chi-Square     1      0.3073    0.5794
+                                 Phi Coefficient                       0.2028
+                                 Contingency Coefficient               0.1987
+                                 Cramer's V                            0.1434
+
+            WARNING: 33% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+                                                    Sample Size = 80
+
+                                                   The Jenner System             04:22 Thursday, December 10, 2026    21
+
+                                                   The FREQ Procedure
+
+                                                 Table of VAR3 by risk
+
+                                 VAR3(病人性别)     risk
+
+                                 Frequency|
+                                 Row Pct  |A低危     |B中危     |C高危     |D极高     |  Total
+                                 ---------+--------+--------+--------+--------+
+                                 男        |     14 |      9 |      7 |      8 |     38
+                                          |  36.84 |  23.68 |  18.42 |  21.05 |
+                                 ---------+--------+--------+--------+--------+
+                                 女        |      9 |     12 |      9 |     12 |     42
+                                          |  21.43 |  28.57 |  21.43 |  28.57 |
+                                 ---------+--------+--------+--------+--------+
+                                 Total          23       21       16       20       80
+
+                                          Statistics for Table of VAR3 by risk
+
+                                 Statistic                     DF       Value      Prob
+                                 ------------------------------------------------------
+                                 Chi-Square                     3      2.3715    0.4990
+                                 Likelihood Ratio Chi-Square    3      2.3817    0.4970
+                                 Mantel-Haenszel Chi-Square     1      1.6742    0.1957
+                                 Phi Coefficient                       0.1722
+                                 Contingency Coefficient               0.1697
+                                 Cramer's V                            0.1722
+
+                                           Fisher's Exact Test
+                                           ----------------------------------
+                                           Table Probability (P)       0.0036
+                                           Pr <= P                     0.5203
+
+                                                    Sample Size = 80
+
+                                                   The Jenner System             04:22 Thursday, December 10, 2026    22
+
+                                                 The LOGISTIC Procedure
+                                                   Model Information              
+
+                                      Data Set                   VPA.CATEDATA     
+                                      Response Variable          risk             
+                                      Number of Response Levels  4                
+                                      Model                      generalized logit
+                                      Optimization Technique     Newton-Raphson   
+
+                                         Number of Observations Read        80
+                                         Number of Observations Used        80
+
+                                                    Response Profile            
+
+                                        Ordered Value  risk      Total Frequency
+                                        -------------  --------  ---------------
+                                                    1  A低危                    23
+                                                    2  B中危                    21
+                                                    3  C高危                    16
+                                                    4  D极高                    20
+
+                                Logits modeled use risk='A低危' as the reference category.
+
+                                               Model Convergence Status           
+
+                                     Convergence criterion (GCONV=1E-8) satisfied.
+
+                                                 Model Fit Statistics                
+
+                                  Criterion  Intercept Only  Intercept and Covariates
+                                  ---------  --------------  ------------------------
+                                  AIC               226.469                   229.402
+                                  SC                233.616                   243.695
+                                  -2 Log L          220.469                   217.402
+
+                                         Testing Global Null Hypothesis: BETA=0      
+
+                                   Test              Chi-Square        DF  Pr > ChiSq
+                                   ----------------  ----------  --------  ----------
+                                   Likelihood Ratio      3.0670         3      0.3814
+                                   Score                 3.0849         3      0.3787
+                                   Wald                  2.9876         3      0.3935
+
+                                        Analysis of Maximum Likelihood Estimates                      
+
+                  Parameter  risk            DF  Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+                  ---------  --------  --------  --------  --------------  ---------------  ----------
+                  Intercept  B中危              1    1.5026          1.1125           1.8244      0.1768
+                  Intercept  C高危              1    0.8108          1.1900           0.4642      0.4957
+                  Intercept  D极高              1    1.4268          1.1254           1.6073      0.2049
+                  VAR4       B中危              1   -0.0331          0.0223           2.1966      0.1383
+                  VAR4       C高危              1   -0.0239          0.0235           1.0330      0.3095
+                  VAR4       D极高              1   -0.0325          0.0226           2.0688      0.1503
+
+                                                  Odds Ratio Estimates                     
+
+                                                                 95% Wald Confidence Limits
+                             Effect    risk      Point Estimate                            
+                             --------  --------  --------------  ------------  ------------
+                             VAR4      B中危                0.967         0.926         1.011
+                             VAR4      C高危                0.976         0.932         1.022
+                             VAR4      D极高                0.968         0.926         1.012
+
+                                                   The Jenner System             04:22 Thursday, December 10, 2026    23
+
+                                                 The LOGISTIC Procedure
+                                                   Model Information              
+
+                                      Data Set                   VPA.CATEDATA     
+                                      Response Variable          risk             
+                                      Number of Response Levels  4                
+                                      Model                      generalized logit
+                                      Optimization Technique     Newton-Raphson   
+
+                                         Number of Observations Read        80
+                                         Number of Observations Used        80
+
+                                                    Response Profile            
+
+                                        Ordered Value  risk      Total Frequency
+                                        -------------  --------  ---------------
+                                                    1  A低危                    23
+                                                    2  B中危                    21
+                                                    3  C高危                    16
+                                                    4  D极高                    20
+
+                                Logits modeled use risk='A低危' as the reference category.
+
+                                                Class Level Information       
+
+                                                              Design Variables
+                                          Class     Value                     
+                                          --------  --------  ----------------
+                                          VAR3      女                        1
+                                                    男                       -1
+
+                                               Model Convergence Status           
+
+                                     Convergence criterion (GCONV=1E-8) satisfied.
+
+                                                 Model Fit Statistics                
+
+                                  Criterion  Intercept Only  Intercept and Covariates
+                                  ---------  --------------  ------------------------
+                                  AIC               226.469                   230.088
+                                  SC                233.616                   244.380
+                                  -2 Log L          220.469                   218.088
+
+                                         Testing Global Null Hypothesis: BETA=0      
+
+                                   Test              Chi-Square        DF  Pr > ChiSq
+                                   ----------------  ----------  --------  ----------
+                                   Likelihood Ratio      2.3817         3      0.4970
+                                   Score                 2.3715         3      0.4990
+                                   Wald                  2.3262         3      0.5075
+
+                                              Type 3 Analysis of Effects           
+
+                                    Effect          DF  Wald Chi-Square  Pr > ChiSq
+                                    --------  --------  ---------------  ----------
+                                    VAR3             3           2.3262      0.5075
+
+                                        Analysis of Maximum Likelihood Estimates                           
+
+             Parameter            risk            DF  Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+             ---------  --------  --------  --------  --------  --------------  ---------------  ----------
+             Intercept            B中危              1   -0.0773          0.3070           0.0633      0.8013
+             Intercept            C高危              1   -0.3467          0.3303           1.1018      0.2939
+             Intercept            D极高              1   -0.1362          0.3126           0.1898      0.6630
+             VAR3       女         B中危              1    0.3646          0.3070           1.4108      0.2349
+             VAR3       女         C高危              1    0.3464          0.3303           1.0999      0.2943
+             VAR3       女         D极高              1    0.4235          0.3126           1.8358      0.1754
+
+                                                 Odds Ratio Estimates                         
+
+                                                                    95% Wald Confidence Limits
+                         Effect           risk      Point Estimate                            
+                         ---------------  --------  --------------  ------------  ------------
+                         VAR3 女 vs 男      B中危                2.074         0.622         6.908
+                         VAR3 女 vs 男      C高危                1.999         0.548         7.299
+                         VAR3 女 vs 男      D极高                2.333         0.685         7.944
+

@@ -1,0 +1,580 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3          libname vpa ".";
+NOTE: Library VPA assigned path=..
+4          data vpa.rawdata;
+5           length VAR1 8 VAR3 8 VAR4 8 VAR7 8 VAR12 8 VAR17 8 VAR22 8 VAR27 8 VAR32 8 VAR37 8 VAR42 8 VAR52 8 VAR57 8 VAR62 8 VAR67 8 VAR72 8 VAR77 8 VAR47 $2 VAR82 $40 VAR2 $8 VAR5 $4 VAR6 $8;
+6          input VAR1 VAR3 VAR4 VAR7 VAR12 VAR17 VAR22 VAR27 VAR32 VAR37 VAR42 VAR52 VAR57 VAR62 VAR67 VAR72 VAR77 VAR47 $ VAR82 :$40.;
+7          datalines;
+88         ;
+89         run;
+NOTE: Variable VAR2 is uninitialized.
+NOTE: Variable VAR5 is uninitialized.
+NOTE: Variable VAR6 is uninitialized.
+
+NOTE: The data set VPA.RAWDATA has 80 observations and 22 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+90
+91         libname vpa ".";
+NOTE: Library VPA assigned path=..
+92
+93         /*资料整理*/
+94         data vpa.data;
+95         set vpa.rawdata;
+96         label VAR1="条码号"	VAR2="姓名"	VAR3="病人性别"	VAR4="病人年龄"VAR5="年龄类型"
+97         VAR6="项目名称1" VAR7="TG" VAR8="参考值1" VAR9="单位1"	VAR10="试验方法1"
+98         VAR11="项目名称2" VAR12="RLP" VAR13="参考值2"	 VAR14="单位	2" VAR15="试验方法2"
+99         VAR16="项目名称3"	VAR17="中间密度脂蛋白"	VAR18="参考值3"	VAR19="单位3"	VAR20="试验方法3"
+100        VAR21="项目名称4"	VAR22="高密度脂蛋白2"	VAR23="参考值4"	VAR24="单位4" VAR25="试验方法4"
+101        VAR26="项目名称5"	VAR27="LDL-C"	VAR28="参考值5"	VAR29="单位5"	VAR30="试验方法5"
+102        VAR31="项目名称6"	VAR32="极低密度脂蛋白3"	VAR33="参考值6"	VAR34="单位6"	VAR35="试验方法6"
+103        VAR36="项目名称7"	VAR37="HDL-C"	VAR38="参考值7"	VAR39="单位7"	VAR40="试验方法7"
+104        VAR41="项目名称8"	VAR42="TC"	VAR43="参考值8"	VAR44="单位8"	VAR45="试验方法8"
+105        VAR46="项目名称9"	VAR47="LDL密度模式"	VAR48="参考值9"	VAR49="单位9"	VAR50="试验方法9"
+106        VAR51="项目名称10"	VAR52="LDL-P"	VAR53="参考值10"	VAR54="单位10"	VAR55="试验方法10"
+107        VAR56="项目名称11"	VAR57="高密度脂蛋白3"	VAR58="参考值11"	VAR59="单位11"	VAR60="试验方法11"
+108        VAR61="项目名称12"	VAR62="低密度脂蛋白"	VAR63="参考值12"	VAR64="单位12"	VAR65="试验方法12"
+109        VAR66="项目名称13"	VAR67="极低密度脂蛋白"	VAR68="参考值13"	VAR69="单位13"	VAR70="试验方法13"
+110        VAR71="项目名称14"	VAR72="非高密度脂蛋白胆固醇"	VAR73="参考值14"	VAR74="单位14"	VAR75="试验方法14"
+111        VAR76="项目名称15"	VAR77="脂蛋白 a(Lp(a))"	VAR78="参考值15"	VAR79="单位15"	VAR80="试验方法15"
+112        VAR81="结果分析"	VAR82="风险评估"	VAR83="防治建议"	VAR84="备注";
+113        RUN;
+NOTE: Variable VAR8 is uninitialized.
+NOTE: Variable VAR9 is uninitialized.
+NOTE: Variable VAR10 is uninitialized.
+NOTE: Variable VAR11 is uninitialized.
+NOTE: Variable VAR13 is uninitialized.
+NOTE: Variable VAR14 is uninitialized.
+NOTE: Variable VAR15 is uninitialized.
+NOTE: Variable VAR16 is uninitialized.
+NOTE: Variable VAR18 is uninitialized.
+NOTE: Variable VAR19 is uninitialized.
+NOTE: Variable VAR20 is uninitialized.
+NOTE: Variable VAR21 is uninitialized.
+NOTE: Variable VAR23 is uninitialized.
+NOTE: Variable VAR24 is uninitialized.
+NOTE: Variable VAR25 is uninitialized.
+NOTE: Variable VAR26 is uninitialized.
+NOTE: Variable VAR28 is uninitialized.
+NOTE: Variable VAR29 is uninitialized.
+NOTE: Variable VAR30 is uninitialized.
+NOTE: Variable VAR31 is uninitialized.
+NOTE: Variable VAR33 is uninitialized.
+NOTE: Variable VAR34 is uninitialized.
+NOTE: Variable VAR35 is uninitialized.
+NOTE: Variable VAR36 is uninitialized.
+NOTE: Variable VAR38 is uninitialized.
+NOTE: Variable VAR39 is uninitialized.
+NOTE: Variable VAR40 is uninitialized.
+NOTE: Variable VAR41 is uninitialized.
+NOTE: Variable VAR43 is uninitialized.
+NOTE: Variable VAR44 is uninitialized.
+NOTE: Variable VAR45 is uninitialized.
+NOTE: Variable VAR46 is uninitialized.
+NOTE: Variable VAR48 is uninitialized.
+NOTE: Variable VAR49 is uninitialized.
+NOTE: Variable VAR50 is uninitialized.
+NOTE: Variable VAR51 is uninitialized.
+NOTE: Variable VAR53 is uninitialized.
+NOTE: Variable VAR54 is uninitialized.
+NOTE: Variable VAR55 is uninitialized.
+NOTE: Variable VAR56 is uninitialized.
+NOTE: Variable VAR58 is uninitialized.
+NOTE: Variable VAR59 is uninitialized.
+NOTE: Variable VAR60 is uninitialized.
+NOTE: Variable VAR61 is uninitialized.
+NOTE: Variable VAR63 is uninitialized.
+NOTE: Variable VAR64 is uninitialized.
+NOTE: Variable VAR65 is uninitialized.
+NOTE: Variable VAR66 is uninitialized.
+NOTE: Variable VAR68 is uninitialized.
+NOTE: Variable VAR69 is uninitialized.
+NOTE: Variable VAR70 is uninitialized.
+NOTE: Variable VAR71 is uninitialized.
+NOTE: Variable VAR73 is uninitialized.
+NOTE: Variable VAR74 is uninitialized.
+NOTE: Variable VAR75 is uninitialized.
+NOTE: Variable VAR76 is uninitialized.
+NOTE: Variable VAR78 is uninitialized.
+NOTE: Variable VAR79 is uninitialized.
+NOTE: Variable VAR80 is uninitialized.
+NOTE: Variable VAR81 is uninitialized.
+NOTE: Variable VAR83 is uninitialized.
+NOTE: Variable VAR84 is uninitialized.
+
+NOTE: There were 80 observations read from the data set VPA.RAWDATA.
+NOTE: The data set VPA.DATA has 80 observations and 22 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+114
+115        PROC FORMAT;
+116        VALUE FSEX 1="男" 2="女";
+117        run;
+NOTE: Format FSEX has been output.
+NOTE: PROCEDURE FORMAT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+118
+119        data vpa.nmiss;
+120        set vpa.data;
+121        if var3^=1 and var3^=2 then delete;
+122        if var1=999999969999 then delete;
+123        run;
+
+NOTE: There were 80 observations read from the data set VPA.DATA.
+NOTE: The data set VPA.NMISS has 80 observations and 22 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+124
+125        data vpa.nmiss;
+126        set vpa.nmiss;
+127        format var3 FSEX.;
+128        run;
+
+NOTE: There were 80 observations read from the data set VPA.NMISS.
+NOTE: The data set VPA.NMISS has 80 observations and 22 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+129
+130        /*资料视觉化*/
+131        proc means data=vpa.nmiss mean median std min max;
+132        var VAR7 VAR12 VAR17 VAR22 VAR27 VAR32 VAR37 VAR42 VAR52 VAR57 VAR62 VAR67 VAR72 VAR77;
+133        run;
+NOTE: PROCEDURE MEANS used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+134
+135        /*资料处理*/
+136        data vpa.puredata;
+137        set vpa.nmiss;
+138        keep VAR3 VAR4 VAR7 VAR12 VAR17 VAR22 VAR27 VAR32 VAR37 VAR42 VAR47 VAR52 VAR57 VAR62 VAR67 VAR72 VAR77 VAR82;
+139        RUN;
+
+NOTE: There were 80 observations read from the data set VPA.NMISS.
+NOTE: The data set VPA.PUREDATA has 80 observations and 18 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+140          /*风险评估为null*/
+141        data vpa.TESTDATA;
+142        set vpa.puredata;
+143        if VAR82="NULL" or index(var82,"由于缺少")>0;
+144        RUN;
+
+NOTE: There were 80 observations read from the data set VPA.PUREDATA.
+NOTE: The data set VPA.TESTDATA has 0 observations and 18 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+145
+146        data vpa.pudata;
+147        set vpa.puredata;
+148        if var82="NULL" or index(var82,"由于缺少")>0 then delete;
+149        if index(var82,'低危')>0 then risk='A低危';
+150        else if index(var82,'中危')>0 then risk="B中危";
+151        else if index(var82,'极高危')>0 then risk='D极高危';
+152        else risk="C高危";
+153        run;
+
+NOTE: There were 80 observations read from the data set VPA.PUREDATA.
+NOTE: The data set VPA.PUDATA has 80 observations and 19 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+154
+155        data aa;
+156        set vpa.pudata;
+157        keep risk;
+158        proc print;
+
+NOTE: There were 80 observations read from the data set VPA.PUDATA.
+NOTE: The data set WORK.AA has 80 observations and 1 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+159        run;
+
+NOTE: There were 80 observations read from the data set WORK.AA.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+160
+161        /*相关*/
+162        proc corr data=vpa.pudata;
+163        var VAR7 VAR12 VAR17 VAR22 VAR27 VAR32 VAR37 VAR42 VAR52 VAR57 VAR62 VAR67 VAR72 VAR77;
+164        run;
+NOTE: PROCEDURE CORR used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+165
+166        RUN;
+167
+168        data jj;
+169        set vpa.pudata;
+170        if var52<1000 then GRLDLP='低';
+171        else if var52<1400 then GRLDLP='中';
+172        else if var52<2200 then GRLDLP='高';
+173        else GRLDLP='极高';
+174        run;
+
+NOTE: There were 80 observations read from the data set VPA.PUDATA.
+NOTE: The data set WORK.JJ has 80 observations and 20 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+175
+176
+177        data vpa.catedata;
+178        set jj;
+179        if var4<50 THEN AGEGR='五十岁以下';
+180        else AGEGR='五十岁及以上';
+181        if var7<1.69 then TGGR='正常';
+182        else TGGR='不正常';
+183        if var12<0.78 then TGRLP='正常';
+184        else TGRLP='不正常';
+185        if var17<0.52 then TGmidzdb='正常';
+186        else TGmidzdb='不正常';
+187        if var22>0.26 then TGhzdb='正常';
+188        else TGhzdb='不正常';
+189        if var27<3.36 then GRLDLC='正常';
+190        else GRLDLC='不正常';
+191        if var32<0.26 then exlow3='正常';
+192        else exlow3='不正常';
+193        if var37>1.03 then GRHDLC='正常';
+194        else GRHDLC='不正常';
+195        if var42<5.17 then GRTC='正常';
+196        else GRTC='不正常';
+197        if var47='A' then LDLmode='正常';
+198        else LDLmode='不正常';
+199        if var57>0.78 then high3='正常';
+200        else high3='不正常';
+201        if var62<2.59 then low='正常';
+202        else low='不正常';
+203        if var67<0.78 then exlow='正常';
+204        else exlow='不正常';
+205        if var72<4.14 then nohigh='正常';
+206        else nohigh='不正常';
+207        if var77<300 then GRALPA='正常';
+208        else GRALPA='不正常';
+209        /*keep var47 agegr tggr tgrlp tgmidzdb tghzdb grldlc exlow3 grhdlc grtc ldlmode grldlp high3 low exlow nohigh gralpa risk;*/
+210        label AGEGR='年龄组' TGGR='甘油三酯' TGRLP='脂蛋白残粒' TGmidzdb='中间密度脂蛋白' TGhzdb='高密度脂蛋白2'
+211        GRLDLC='低密度脂蛋白胆固醇(LDL-C)' exlow3='极低密度脂蛋白3' GRHDLC='高密度脂蛋白胆固醇(HDL-C)' GRTC='总胆固醇(TC)'
+212        LDLmode='LDL密度模式' GRLDLP='低密度脂蛋白颗粒(LDL-P)' high3='高密度脂蛋白3' low='低密度脂蛋白' exlow='极低密度脂蛋白'
+213        nohigh='非高密度脂蛋白胆固醇' GRALPA='脂蛋白 a(Lp(a))';
+214        run;
+
+NOTE: There were 80 observations read from the data set WORK.JJ.
+NOTE: The data set VPA.CATEDATA has 80 observations and 35 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+215
+216        proc gchart data=vpa.pudata;
+217        vbar var4;
+218        run;
+219
+220        data mb;
+NOTE: PROCEDURE GCHART used (Total process time):
+      real time           0.10 seconds
+      cpu time            0.08 seconds
+      
+
+221        set vpa.catedata;
+222        if GRLDLC='正常';
+223        run;
+
+NOTE: There were 80 observations read from the data set VPA.CATEDATA.
+NOTE: The data set WORK.MB has 24 observations and 35 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+224        proc freq data=mb;
+225        tables grldlp*risk/chisq nopercent nocol;
+226        run;
+NOTE: PROCEDURE FREQ used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+227        proc logistic data=mb plots=effect;
+228        model risk(reference='A低危')=var52 / link=glogit;
+229        output out=aa pred=fitted_p;
+230        run;
+NOTE: The data set WORK.AA has 96 observations and 37 variables.
+NOTE: PROCEDURE LOGISTIC used (Total process time):
+      real time           0.08 seconds
+      cpu time            0.08 seconds
+      
+
+231
+232        /*类别型相关*/
+233        /*甘油三脂&脂蛋白残粒*/
+234        proc freq data=vpa.catedata;
+235        tables TGGR*TGRLP/chisq nopercent nocol;
+236        run;/*强相关*/
+NOTE: PROCEDURE FREQ used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+237
+238        /*甘油三酯&极低密度脂蛋白3*/
+239        proc freq data=vpa.catedata;
+240        tables TGGR*exlow3/chisq nopercent nocol;
+241        run;/*强相关 不存在极低3正常，甘油三酯不正常者*/
+NOTE: PROCEDURE FREQ used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+242
+243        /*甘油三酯&极低密度脂蛋白*/
+244        proc freq data=vpa.catedata;
+245        tables TGGR*exlow/chisq nopercent nocol fisher;
+246        run;/*强相关*/
+NOTE: PROCEDURE FREQ used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+247
+248        /*脂蛋白残粒&中间密度脂蛋白*/
+249        proc freq data=vpa.catedata;
+250        tables TGRLP*TGmidzdb/chisq nopercent nocol fisher;
+251        run;/*强相关 不存在中间密度脂蛋白不正常，脂蛋白残粒正常者*/
+NOTE: PROCEDURE FREQ used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+252
+253        /*脂蛋白残粒&极低密度脂蛋白3*/
+254        proc freq data=vpa.catedata;
+255        tables TGRLP*exlow3/chisq nopercent nocol fisher;
+256        run;/*强相关 不存在脂蛋白正常，极低3不正常者*/
+NOTE: PROCEDURE FREQ used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+257
+258        /*脂蛋白残粒&极低密度脂蛋白*/
+259        proc freq data=vpa.catedata;
+260        tables TGRLP*exlow/chisq nopercent nocol;
+261        run;/*强相关*/
+NOTE: PROCEDURE FREQ used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+262
+263        /*脂蛋白残粒&非高密度脂蛋白胆固醇*/
+264        proc freq data=vpa.catedata;
+265        tables TGRLP*nohigh/chisq nopercent nocol;
+266        run;/*强相关*/
+NOTE: PROCEDURE FREQ used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+267
+268        /*中间密度脂蛋白&极低密度脂蛋白3*/
+269        proc freq data=vpa.catedata;
+270        tables TGmidzdb*exlow3/chisq nopercent nocol fisher;
+271        run;/*强相关 不存在极低3正常，中间密度不正常者*/
+NOTE: PROCEDURE FREQ used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+272
+273        /*中间密度脂蛋白&非高密度脂蛋白胆固醇*/
+274        proc freq data=vpa.catedata;
+275        tables TGmidzdb*nohigh/chisq nopercent nocol;
+276        run;/*强相关*/
+NOTE: PROCEDURE FREQ used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+277
+278        /*高密度脂蛋白2&高密度脂蛋白胆固醇(HDL-C)*/
+279        proc freq data=vpa.catedata;
+280        tables TGhzdb*GRHDLC/chisq nopercent nocol fisher;
+281        run;/*强相关*/
+NOTE: PROCEDURE FREQ used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+282
+283        /*高密度脂蛋白2&高密度脂蛋白3*/
+284        proc freq data=vpa.catedata;
+285        tables TGhzdb*high3/chisq nopercent nocol;
+286        run;/*强相关*/
+NOTE: PROCEDURE FREQ used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+287
+288        /*低密度脂蛋白胆固醇(LDL-C)&总胆固醇(TC)*/
+289        proc freq data=vpa.catedata;
+290        tables GRLDLC*GRTC/chisq nopercent nocol fisher;
+291        run;/*强相关*/
+NOTE: PROCEDURE FREQ used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+292
+293        /*低密度脂蛋白胆固醇(LDL-C)&低密度脂蛋白颗粒(LDL-P)*/
+294        proc freq data=vpa.catedata;
+295        tables GRLDLC*GRLDLP/chisq nopercent nocol fisher;
+296        run;/*强相关 不存在低密度脂蛋白颗粒低,低密度脂蛋白胆固醇不正常者*/
+NOTE: PROCEDURE FREQ used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+297
+298        /*低密度脂蛋白胆固醇(LDL-C)&低密度脂蛋白*/
+299        proc freq data=vpa.catedata;
+300        tables GRLDLC*low/chisq nopercent nocol fisher;
+301        run;/*强相关*/
+NOTE: PROCEDURE FREQ used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+302
+303        /*低密度脂蛋白胆固醇(LDL-C)&非高密度脂蛋白胆固醇*/
+304        proc freq data=vpa.catedata;
+305        tables GRLDLC*nohigh/chisq nopercent nocol fisher;
+306        run;/*强相关*/
+NOTE: PROCEDURE FREQ used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+307
+308        /*极低密度脂蛋白3&极低密度脂蛋白*/
+309        proc freq data=vpa.catedata;
+310        tables exlow3*exlow/chisq nopercent nocol fisher;
+311        run;/*强相关 不存在极低3正常，极低不正常者*/
+NOTE: PROCEDURE FREQ used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+312
+313        /*高密度脂蛋白胆固醇(HDL-C)&高密度脂蛋白3*/
+314        proc freq data=vpa.catedata;
+315        tables GRHDLC*high3/chisq nopercent nocol fisher;
+316        run;/*强相关*/
+NOTE: PROCEDURE FREQ used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+317
+318        /*总胆固醇(TC)&低密度脂蛋白颗粒(LDL-P)*/
+319        proc freq data=vpa.catedata;
+320        tables grtc*grldlp/chisq nopercent nocol fisher;
+321        run;/*强相关 不存在总胆固醇不正常，LDL-P低者；不存在总胆固醇正常，LDL-P极低者*/
+NOTE: PROCEDURE FREQ used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+322
+323        /*总胆固醇(TC)&低密度脂蛋白*/
+324        proc freq data=vpa.catedata;
+325        tables grtc*low/chisq nopercent nocol fisher;
+326        run;/*强相关*/
+NOTE: PROCEDURE FREQ used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+327
+328        /*总胆固醇(TC)&非高密度脂蛋白胆固醇*/
+329        proc freq data=vpa.catedata;
+330        tables grtc*nohigh/chisq nopercent nocol fisher;
+331        run;/*强相关*/
+NOTE: PROCEDURE FREQ used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+332
+333        /*低密度脂蛋白颗粒(LDL-P)&低密度脂蛋白*/
+334        proc freq data=vpa.catedata;
+335        tables grldlp*low/chisq nopercent nocol fisher;
+336        run;/*强相关 不存在低密度脂蛋白不正常，ldlp低者*/
+NOTE: PROCEDURE FREQ used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+337
+338        /*低密度脂蛋白颗粒(LDL-P)&非高密度脂蛋白胆固醇*/
+339        proc freq data=vpa.catedata;
+340        tables grldlp*nohigh/chisq nopercent nocol fisher;
+341        run;/*强相关 不存在非高密度脂蛋白胆固醇正常，ldlp极高和中者*/
+NOTE: PROCEDURE FREQ used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+342
+343        /*低密度脂蛋白&非高密度脂蛋白胆固醇*/
+344        proc freq data=vpa.catedata;
+345        tables low*nohigh/chisq nopercent nocol fisher;
+346        run;/*强相关*/
+NOTE: PROCEDURE FREQ used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+347
+348
+349
+350
+351
