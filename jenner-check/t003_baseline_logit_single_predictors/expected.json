@@ -1,0 +1,16 @@
+{
+  "_captured_at": "2026-12-10T04:22:54.743614Z",
+  "_captured_run_id": "r_706fe4f1a70a474c89d9ae06a7f7527f",
+  "status": "ok",
+  "exit_code": 1,
+  "log_contains": [
+    "NOTE: The data set VPA.RAWDATA has 80 observations and 22 variables.",
+    "NOTE: There were 80 observations read from the data set VPA.RAWDATA.",
+    "NOTE: The data set VPA.DATA has 80 observations and 22 variables.",
+    "NOTE: There were 80 observations read from the data set VPA.DATA."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ]
+}

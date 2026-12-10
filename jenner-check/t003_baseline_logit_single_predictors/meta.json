@@ -1,0 +1,1 @@
+{"bundle":"t003_baseline_logit_single_predictors","source_file":"vpa.sas","source_blob_sha":"9669a9c08404fd5154536c8ab87aa366b02e15af","source_commit":"d26298d7cd902157e2bd6377f7c1ac8de2ba1af4","notes":"Statements from vpa.sas, converted from GBK to UTF-8 with the libname path pointed at the working folder; rawdata is a small mock dataset in autoexec.sas."}
